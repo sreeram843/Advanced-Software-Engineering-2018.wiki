@@ -20,7 +20,7 @@ Install below softwares/technologies:
 
 Screenshots
 
-https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/LAB1/Documentation/Github.png
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/LAB1/Documentation/Github.png)
 
 GitHub is a Git repository hosting service, but it adds many of its own
 features. While Git is a command line tool, GitHub provides a Web-based
