@@ -18,7 +18,7 @@ Hypertext Markup Language (HTML) is the standard markup language for creating we
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/jsfile.png)
 
-an object-oriented computer programming language commonly used to create interactive effects within web browsers. With this, we have written a script to shown the weather of the location with State and City as use case attributes and give information of the city's weather. We have used the google open weather API and took the information about the city weather.
+an object-oriented computer programming language commonly used to create interactive effects within web browsers. With this, we have written a script to shown the weather of the location with State and City as use case attributes and give information of the city's weather. We have used the open weather API and took the information about the city weather.
 
 
 
@@ -52,3 +52,4 @@ Pushed all the data to the remote GitHub repository.
 References:
 https://www.zenhub.com/
 https://github.com/
+https://openweathermap.org/api
