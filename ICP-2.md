@@ -34,7 +34,7 @@ Created LAB1 as Github upload Folder.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/Github2.png)
 
-Added Source and Documentation.:
+Added Source and Documentation:
 
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/github3.png)
@@ -42,3 +42,5 @@ Added Source and Documentation.:
 All the code have been uploaded to the Source folder
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/Gitpush.png)
+
+Pushed all the data to the remote GitHub repository.
