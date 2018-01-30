@@ -12,7 +12,7 @@ Screenshots
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/html%20file.png)
 
-[]!(https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/javascript.png)
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/javascript.png)
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/jsfile.png)
 
