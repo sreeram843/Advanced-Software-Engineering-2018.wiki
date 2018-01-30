@@ -12,20 +12,23 @@ Screenshots
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/html%20file.png)
 
-Hypertext Markup Language (HTML) is the standard markup language for creating web pages and web applications.
+Hypertext Markup Language (HTML) is the standard markup language for creating web pages and web applications. With the help of this, we have created the application. We have given all the attributes, buttons in this file. 
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/javascript.png)
 
-an object-oriented computer programming language commonly used to create interactive effects within web browsers.
-
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/jsfile.png)
+
+an object-oriented computer programming language commonly used to create interactive effects within web browsers. With this, we have written a script to shown the weather of the location with State and City as use case attributes and give information of the city's weather. We have used the google open weather API and took the information about the city weather.
+
+
 
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/Weather%20App.png)
+Application we have created with the given requirements
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/CSS.png)
 
-CSS stands for Cascading Style Sheets. CSS describes how HTML elements are to be displayed on screen, paper, or in other media. CSS saves a lot of work. It can control the layout of multiple web pages all at once. External stylesheets are stored in CSS files.
+CSS stands for Cascading Style Sheets. CSS describes how HTML elements are to be displayed on screen, paper, or in other media. CSS saves a lot of work. It can control the layout of multiple web pages all at once. External stylesheets are stored in CSS files. We have added the background colors and other changes like font and background images with CSS.
 
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/Github1.png)
