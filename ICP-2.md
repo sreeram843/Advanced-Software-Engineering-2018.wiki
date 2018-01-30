@@ -24,7 +24,6 @@ an object-oriented computer programming language commonly used to create interac
 
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/Weather%20App.png)
-
 Application we have created with the given requirements
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/CSS.png)
