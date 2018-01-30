@@ -1,6 +1,6 @@
 Member 1 Name: Mentey,Satya Venkata Ranga Janaki Sriram Class id: 20
 
-Member 2 Name: Chithari Amaravathi, Rajiv Varma Class id: 4 https://github.com/varma1096/ASE-/wiki/lab-1
+Member 2 Name: Chithari Amaravathi, Rajiv Varma Class id: 4 
 
 ICP team ID: 6-1
 
@@ -10,7 +10,7 @@ Create a single page application using bootstrap framework1.The page should have
 
 Screenshots
 
-[]!(https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/html%20file.png)
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/html%20file.png)
 
 []!(https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/javascript.png)
 
