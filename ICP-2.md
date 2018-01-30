@@ -6,7 +6,9 @@ ICP team ID: 6-1
 
 The Summary of the ICP 2 is:
 
-Create a single page application using bootstrap framework1.The page should have two text fields that take state code, for example, MO and city name: Kansas City2.Pass those values and display weather details of the city like temperature, wind, pressure, humidity etc.
+Create a single page application using bootstrap framework
+1.The page should have two text fields that take state code, for example, MO and city name: Kansas City
+2.Pass those values and display weather details of the city like temperature, wind, pressure, humidity etc.
 
 Screenshots
 
