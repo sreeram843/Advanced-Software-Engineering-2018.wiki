@@ -24,11 +24,12 @@ an object-oriented computer programming language commonly used to create interac
 
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/Weather%20App.png)
+
 Application we have created with the given requirements
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/CSS.png)
 
-CSS stands for Cascading Style Sheets. CSS describes how HTML elements are to be displayed on screen, paper, or in other media. CSS saves a lot of work. It can control the layout of multiple web pages all at once. External stylesheets are stored in CSS files. We have added the background colors and other changes like font and background images with CSS.
+CSS stands for Cascading Style Sheets. CSS describes how HTML elements are to be displayed on the screen, paper, or in other media. CSS saves a lot of work. It can control the layout of multiple web pages all at once. External stylesheets are stored in CSS files. We have added the background colors and other changes like font and background images with CSS.
 
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP2/Documentation/Github1.png)
