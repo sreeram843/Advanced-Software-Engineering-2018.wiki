@@ -5,7 +5,7 @@ After installing the Android Studio , We create an xml file for the page/activit
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/xml%20code.png)
 
-https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/java%20code.png
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/java%20code.png)
 
 2) The screenshots for the github account and git desktop.
 
