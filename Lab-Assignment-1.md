@@ -1,10 +1,10 @@
-Member 1 Name: **Mentey,Satya Venkata Ranga Janaki Sriram **
-Class id: 20
+Member 1 Name: **Mentey,Satya Venkata Ranga Janaki Sriram**
+Class id: **20**
 
-Member 2 Name: **Chithari Amaravathi, Rajiv Varma **
-Class id: 4
+Member 2 Name: **Chithari Amaravathi, Rajiv Varma**
+Class id: **4**
 
-ICP team ID: 6-1
+ICP team ID: **6-1**
 
 The Summary of the Lab Assignment 1 is:
 
