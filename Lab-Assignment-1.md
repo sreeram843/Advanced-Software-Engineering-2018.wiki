@@ -39,11 +39,12 @@ Created LAB1 as Github upload Folder.
 Added Source and Documentation:
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/git2.png)
 
-All the code have been uploaded to the Source folder
+All the code have been uploaded to the Source folder & Images to Documentaion folder
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/git3.png)
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/git4.png)
 
+Pushed everything into Github Remote
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/git5.png)
 
 Remote Github :![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/git%20remote.png)
