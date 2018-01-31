@@ -1,11 +1,34 @@
-1)The below screenshot shows the 'Hello World' android application executed in the emulator.
-![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/emulator.png)
+Member 1 Name: Mentey,Satya Venkata Ranga Janaki Sriram Class id: 20
 
-After installing the Android Studio , We create an xml file for the page/activity layout and a java file to invoke the methods associated with the application.The XML code for the app is shown below which has the attribute android:text="Hello World" with the specific size and the respective java code for it .
+Member 2 Name: Chithari Amaravathi, Rajiv Varma Class id: 4
+
+ICP team ID: 6-1
+
+The Summary of the Lab Assignment 1 is:
+
+1)Create Hello World App in android and briefly summarize the steps in the wiki page
+
+2)Create GitHub Account.Create a repository by name "CS5551_teamname_labassignments"Create 2 (Source and Documentation) directories in local GitHuband push it to remote
+
+3)Create ZenHub Tool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
+
+4)Create Wiki pageCreate a wiki page for your lab assignment through GitHub. Put the screenshots of analytics graph under documentation directory in the localand   sync it to remote GitHubWiki Guidelines:
+a)The wiki page should highlight each team members contribution towards completion of the assignment
+b)The page should be nicely documented with output screenshots and small code snippets with explanation
+c)The page may have references or tutorials you referred towards completion ofthe assignment
+d)The page should have the contribution chart 
+
+5)Creatly ToolDraw the class diagram for bank ATM 
+
+
+1) After installing the Android Studio, We create an xml file for the page/activity layout and a java file to invoke the methods associated with the application.The XML code for the app is shown below which has the attribute android:text="Hello World" with the specific size and the respective java code for it.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/xml%20code.png)
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/java%20code.png)
+
+The below screenshot shows the 'Hello World' android application executed in the emulator.
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/emulator.png)
 
 2) The screenshots for the github account and git desktop.
 
