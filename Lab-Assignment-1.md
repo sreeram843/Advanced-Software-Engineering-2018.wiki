@@ -33,10 +33,13 @@ The below screenshot shows the 'Hello World' android application executed in the
 
 2) The screenshots for the github account and git desktop.
 
+Created LAB1 as Github upload Folder.
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/Git1.png)
 
+Added Source and Documentation:
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/git2.png)
 
+All the code have been uploaded to the Source folder
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/git3.png)
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/git4.png)
