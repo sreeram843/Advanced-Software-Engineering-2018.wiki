@@ -20,6 +20,7 @@ d)The page should have the contribution chart
 
 5)Creatly ToolDraw the class diagram for bank ATM 
 
+ScreenShots and Explanations:
 
 1) After installing the Android Studio, We create an xml file for the page/activity layout and a java file to invoke the methods associated with the application.The XML code for the app is shown below which has the attribute android:text="Hello World" with the specific size and the respective java code for it.
 
