@@ -1,6 +1,8 @@
-Member 1 Name: Mentey,Satya Venkata Ranga Janaki Sriram Class id: 20
+Member 1 Name: Mentey,Satya Venkata Ranga Janaki Sriram 
+Class id: 20
 
-Member 2 Name: Chithari Amaravathi, Rajiv Varma Class id: 4
+Member 2 Name: Chithari Amaravathi, Rajiv Varma 
+Class id: 4
 
 ICP team ID: 6-1
 
@@ -24,7 +26,7 @@ d)The page should have the contribution chart
 ScreenShots and Explanations:
 
 Software Used:
-Android Studio is the officially integrated development environment (IDE) for Google's Android operating system, built on JetBrains' IntelliJ IDEA software and designed specifically for Android development. It is available for download on Windows, macOS and Linux based operating systems[8][9]. It is a replacement for the Eclipse Android Development Tools (ADT) as primary IDE for native Android application development.
+Android Studio is the officially integrated development environment (IDE) for Google's Android operating system, built on JetBrains' IntelliJ IDEA software and designed specifically for Android development. It is available for download on Windows, macOS and Linux based operating systems. It is a replacement for the Eclipse Android Development Tools (ADT) as primary IDE for native Android application development.
 
 1) After installing the Android Studio, We create an XML file for the page/activity layout and a java file to invoke the methods associated with the application.The XML code for the app is shown below which has the attribute android:text="Hello World" with the specific size and the respective java code for it.
 
@@ -37,7 +39,7 @@ The screenshot shows the 'Hello World' android application executed in the emula
 
 2) The screenshots for the GitHub account and git desktop.
 
-Created LAB1 as Github upload Folder.
+Created Lab Assignment 1 as Github upload Folder.
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/Git1.png)
 
 Added Source and Documentation:
