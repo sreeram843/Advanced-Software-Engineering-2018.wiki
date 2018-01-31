@@ -23,6 +23,9 @@ d)The page should have the contribution chart
 
 ScreenShots and Explanations:
 
+Software Used:
+Android Studio is the officially integrated development environment (IDE) for Google's Android operating system, built on JetBrains' IntelliJ IDEA software and designed specifically for Android development. It is available for download on Windows, macOS and Linux based operating systems[8][9]. It is a replacement for the Eclipse Android Development Tools (ADT) as primary IDE for native Android application development.
+
 1) After installing the Android Studio, We create an XML file for the page/activity layout and a java file to invoke the methods associated with the application.The XML code for the app is shown below which has the attribute android:text="Hello World" with the specific size and the respective java code for it.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/xml%20code.png)
