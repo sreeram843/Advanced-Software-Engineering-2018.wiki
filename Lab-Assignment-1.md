@@ -1,7 +1,7 @@
-Member 1 Name: **Mentey,Satya Venkata Ranga Janaki Sriram**
+Member 1 Name: **Mentey,Satya Venkata Ranga Janaki Sriram** <br />
 Class id: **20**
 
-Member 2 Name: **Chithari Amaravathi, Rajiv Varma**
+Member 2 Name: **Chithari Amaravathi, Rajiv Varma** <br />
 Class id: **4**
 
 ICP team ID: **6-1**
@@ -73,7 +73,7 @@ Milestone 3
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/bank%20ATM%20(1).png)
 
-References:
+References:<br />
 https://en.wikipedia.org/wiki/Android_Studio
 
 Link to Source Code:https://github.com/sreeram843/Advanced-Software-Engineering-2018/tree/master/Lab%20Assignment%201/Source
