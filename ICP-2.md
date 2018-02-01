@@ -1,7 +1,7 @@
 Member 1 Name: Mentey,Satya Venkata Ranga Janaki Sriram Class id: 20
 
-Member 2 Name: Chithari Amaravathi, Rajiv Varma Class id: 5
-
+Member 2 Name: Chithari Amaravathi, Rajiv Varma Class id: 4
+Wiki link :https://github.com/varma1096/ASE-/wiki/ICP2
 ICP team ID: 6-1
 
 The Summary of the ICP 2 is:
