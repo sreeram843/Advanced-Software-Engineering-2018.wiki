@@ -1,12 +1,14 @@
-Member 1 Name: **Mentey,Satya Venkata Ranga Janaki Sriram** <br />
+Member 1 <br />
+Name: **Mentey,Satya Venkata Ranga Janaki Sriram** <br />
 Class id: **20**
 
-Member 2 Name: **Chithari Amaravathi, Rajiv Varma** <br />
+Member 2 <br />
+Name: **Chithari Amaravathi, Rajiv Varma** <br />
 Class id: **4**
 
 ICP team ID: **6-1**
 
-The Summary of the Lab Assignment 1 is:
+**The Summary of the Lab Assignment 1 is:**
 
 1)Create Hello World App in android and briefly summarize the steps in the wiki page
 
@@ -23,11 +25,10 @@ d)The page should have the contribution chart
 
 5)Creatly ToolDraw the class diagram for bank ATM 
 
-ScreenShots and Explanations:
+## ScreenShots and Explanations: 
 
-Software Used:
+### Software Used:
 Android Studio is the officially integrated development environment (IDE) for Google's Android operating system, built on JetBrains' IntelliJ IDEA software and designed specifically for Android development. It is available for download on Windows, macOS and Linux based operating systems. It is a replacement for the Eclipse Android Development Tools (ADT) as primary IDE for native Android application development.
-
 1) After installing the Android Studio, We create an XML file for the page/activity layout and a java file to invoke the methods associated with the application.The XML code for the app is shown below which has the attribute android:text="Hello World" with the specific size and the respective java code for it.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%201/Documentation/xml%20code.png)
