@@ -25,8 +25,6 @@ ICP team ID: 6-1
 
 AngularJS is what HTML would have been, had it been designed for building web-apps. Declarative templates with data-binding, MVW, MVVM, MVC, dependency injection and great testability story all implemented with pure client-side JavaScript!
 
-WebStorm is a powerful and intelligent IDE that gives you the best coding assistance for JavaScript, HTML and CSS and a wide range of modern web technologies. WebStorm is perfectly equipped for complex client-side development and server-side development with Node.js.
-
 ### Edamam API: ###
 The Edamam Recipe Search and Diet API lets you integrate recipes and the faceted recipe also count the calories search into your websites or mobile applications. They search algorithm returns the most relevant recipes from the most popular and best recipes along with the calorie count from sources on the web.
 
@@ -49,7 +47,7 @@ Application with Calorie Count and Text to speech of the Input are as follows
 References:
 https://webcache.googleusercontent.com/search?q=cache:FcY34us0VBAJ:https://www.ibm.com/watson/developercloud/text-to-speech/api/v1/+&cd=2&hl=en&ct=clnk&gl=us
 https://market.mashape.com/edamam/recipe-search-and-diet
-https:Wikipedia.com
+https://en.wikipedia.org/wiki/AngularJS
 
 
 
