@@ -29,3 +29,20 @@ WebStorm is a powerful and intelligent IDE that gives you the best coding assist
 
 ### Edamam API: ###
 The Edamam Recipe Search and Diet API lets you integrate recipes and the faceted recipe also count the calories search into your websites or mobile applications. They search algorithm returns the most relevant recipes from the most popular and best recipes along with the calorie count from sources on the web.
+
+### IBM Watson Speech API's: ###
+The IBM® Text to Speech service provides an API that uses IBM's speech-synthesis capabilities to synthesize text into natural-sounding speech in a variety of languages, dialects, and voices. The service supports at least one male or female voice, sometimes both, for each language. 
+
+
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP3/Documentation/Code%201.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP3/Documentation/Code%202.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP3/Documentation/Code%203.png)
+
+Application with Calorie Count and Text to speech of the Input are as follows
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP3/Documentation/Application.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP3/Documentation/Application%202.png)
+
