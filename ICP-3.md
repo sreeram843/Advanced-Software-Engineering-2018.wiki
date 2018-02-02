@@ -1,0 +1,31 @@
+Member 1 
+Name: Mentey,Satya Venkata Ranga Janaki Sriram 
+Class id: 20
+
+Member 2 
+Name: Chithari Amaravathi, Rajiv Varma 
+Class id: 4
+
+Wiki link 👎 
+
+
+ICP team ID: 6-1
+
+**The Summary of the ICP 3 is:**
+
+1.Create your own necessary keys (Edamam and IBM Watson text to speech API’s) to complete assignment 
+
+2.Makean application using *url-1 to display following info:Calories and Total Weight 
+
+3.and also use Watson Text to speech api using url-2 to speak out the searched keyword
+
+##ScreenShots and Explanations:##
+
+##Software Used:##
+
+AngularJS is what HTML would have been, had it been designed for building web-apps. Declarative templates with data-binding, MVW, MVVM, MVC, dependency injection and great testability story all implemented with pure client-side JavaScript!
+
+WebStorm is a powerful and intelligent IDE that gives you the best coding assistance for JavaScript, HTML and CSS and a wide range of modern web technologies. WebStorm is perfectly equipped for complex client-side development and server-side development with Node.js.
+
+###Edamam API:
+The Edamam Recipe Search and Diet API lets you integrate recipes and the faceted recipe also count the calories search into your websites or mobile applications. They search algorithm returns the most relevant recipes from the most popular and best recipes along with the calorie count from sources on the web.
