@@ -19,13 +19,13 @@ ICP team ID: 6-1
 
 3.and also use Watson Text to speech api using url-2 to speak out the searched keyword
 
-##ScreenShots and Explanations:##
+## ScreenShots and Explanations: ##
 
-##Software Used:##
+## Software Used: ##
 
 AngularJS is what HTML would have been, had it been designed for building web-apps. Declarative templates with data-binding, MVW, MVVM, MVC, dependency injection and great testability story all implemented with pure client-side JavaScript!
 
 WebStorm is a powerful and intelligent IDE that gives you the best coding assistance for JavaScript, HTML and CSS and a wide range of modern web technologies. WebStorm is perfectly equipped for complex client-side development and server-side development with Node.js.
 
-###Edamam API:
+### Edamam API: ###
 The Edamam Recipe Search and Diet API lets you integrate recipes and the faceted recipe also count the calories search into your websites or mobile applications. They search algorithm returns the most relevant recipes from the most popular and best recipes along with the calorie count from sources on the web.
