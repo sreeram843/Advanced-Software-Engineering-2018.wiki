@@ -5,6 +5,8 @@ Class id: **20**
 Member 2 <br />
 Name: **Chithari Amaravathi, Rajiv Varma** <br />
 Class id: **4**
+ 
+Wiki link :https://github.com/varma1096/ASE-/wiki/lab-1
 
 ICP team ID: **6-1**
 
