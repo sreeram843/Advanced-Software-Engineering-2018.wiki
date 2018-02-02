@@ -31,7 +31,9 @@ The Edamam Recipe Search and Diet API lets you integrate recipes and the faceted
 ### IBM Watson Speech API's: ###
 The IBM® Text to Speech service provides an API that uses IBM's speech-synthesis capabilities to synthesize text into natural-sounding speech in a variety of languages, dialects, and voices. The service supports at least one male or female voice, sometimes both, for each language. 
 
+We've implemented this assignment in Angular JS as the code snippet shows below.Using the Edamam's API , we retrieved the number of calories by entering the amount of quantity of food.We get the details in number of calories and weight.
 
+We make a couple of API requests using our created username and password as shown in the below code snippet. One request is to obtain the calories and weight of the entered quantity of food.And the other using the Watson's platform to convert the obtained result to speech.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP3/Documentation/Code%201.png)
 
