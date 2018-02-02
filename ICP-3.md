@@ -45,8 +45,8 @@ Application with Calorie Count and Text to speech of the Input are as follows
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP3/Documentation/Application%202.png)
 
 References:
-https://webcache.googleusercontent.com/search?q=cache:FcY34us0VBAJ:https://www.ibm.com/watson/developercloud/text-to-speech/api/v1/+&cd=2&hl=en&ct=clnk&gl=us </br>
-https://market.mashape.com/edamam/recipe-search-and-diet </br>
+https://www.ibm.com/watson/developercloud/text-to-speech/api/v1/+&cd=2&hl=en&ct=clnk&gl=us
+https://market.mashape.com/edamam/recipe-search-and-diet 
 https://en.wikipedia.org/wiki/AngularJS
 
 
