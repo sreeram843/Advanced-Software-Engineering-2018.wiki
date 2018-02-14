@@ -52,6 +52,7 @@ With the help of Facebook login, the user can log in to the application with cho
 **Mashup Application:**
 When the user logs into the application, the user is able to search by keyword and Translate it to language given in checklist.
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Translate.png)
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Application%20Working.png)
 
 **Contact Page:**
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Contact.png)
