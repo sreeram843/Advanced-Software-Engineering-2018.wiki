@@ -37,16 +37,20 @@ A mashup (computer industry jargon), in web development, is a web page, or web a
 
 **Login Page:**
 Web Application for Login Page: User needs to enter his username and password. log in to an application if he is an existing user.
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Login.png)
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Logout.png)
 
 **Register Page:**
 The user needs to register in the application to Log into the application.
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Register.png)
 
 **Oauth with Facebook and Google:**
 With the help of Facebook login, We can login to the application with Facebook username and password. If the user is not having a Facebook account, User can create one.
 
 With the help of Facebook login, the user can log in to the application with choose from existing accounts if he has one else he will create one. the user needs to enter username and password.
 
-**Mashup Application with Youtube:**
-When the user logs into the application, the user is able to search by keyword and can get the Top 10 trending videos with that keyword. By clicking on the play button it will redirect to YouTube and video will start playing.
+**Mashup Application:**
+When the user logs into the application, the user is able to search by keyword and Translate it to language given in checklist.
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Translate.png)
 
 **Contact Page:**
