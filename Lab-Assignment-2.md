@@ -1,5 +1,5 @@
 Member 1 
-Name: **Mentey,Satya Venkata Ranga Janaki Sriram**
+Name: Mentey,Satya Venkata Ranga Janaki Sriram </br>
 Class id: 20
 
 Member 2 
@@ -32,21 +32,21 @@ Check your JavaScript code quality using JSLint tool
 
 ## ScreenShots and Explanations: 
 
-Mashup (web application hybrid):
+**Mashup (web application hybrid):**
 A mashup (computer industry jargon), in web development, is a web page, or web application, that uses content from more than one source to create a single new service displayed in a single graphical interface.
 
-Login Page:
-Web Application for Login Page: Here the user will enter his username and password and then login if he is an existing user.
+**Login Page:**
+Web Application for Login Page: User needs to enter his username and password. log in to an application if he is an existing user.
 
-Register Page:
-Here the user will register himself if he already doesn't have an existing account. He enters different fields like name, email id etc and then sets a username and password for his account.
+**Register Page:**
+The user needs to register in the application to Log into the application.
 
-Oauth with Facebook and Google:
-Here the user will login using Facebook. He will enter his username/Phone number and password and then login if he is an existing user or create an account on Facebook if he doesn't have one.
+**Oauth with Facebook and Google:**
+With the help of Facebook login, We can login to the application with Facebook username and password. If the user is not having a Facebook account, User can create one.
 
-Here the user will login using Google. He will first choose from existing accounts if he has one else he will create one. He will enter his username and password and then login.
+With the help of Facebook login, the user can log in to the application with choose from existing accounts if he has one else he will create one. the user needs to enter username and password.
 
-Mashup Application with Youtube:
-Once the user login's into his account(either using username-passord or FACEBOOK or GOOGLE+, he will be redirected to the home page where 10 most trending Youtube videos will be displayed of the searched keyword entered by the user along with the translated search keyword from English to Arabic. A feature to play the video is also provided. Once you click the button 'Play Video', the user will be able to play the corresponding video. 
+**Mashup Application with Youtube:**
+When the user logs into the application, the user is able to search by keyword and can get the Top 10 trending videos with that keyword. By clicking on the play button it will redirect to YouTube and video will start playing.
 
-Contact Page:
+**Contact Page:**
