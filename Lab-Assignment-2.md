@@ -1,16 +1,16 @@
-Member 1 
-Name: Mentey,Satya Venkata Ranga Janaki Sriram </br>
-Class id: 20
+**Member 1 
+Name:** Mentey,Satya Venkata Ranga Janaki Sriram </br>
+**Class id:** 20
 
-Member 2 
-Name: Chithari Amaravathi, Rajiv Varma 
-Class id: 4
+**Member 2 
+Name:** Chithari Amaravathi, Rajiv Varma 
+**Class id:** 4
 
-Wiki link :
+**Wiki link :**
 
 ICP team ID: 6-1
 
-The Summary of the Lab Assignment 2 is:
+**The Summary of the Lab Assignment 2 is:**
 
 Create the Web application using bootstrap framework having
 1.Login and Register Pages
