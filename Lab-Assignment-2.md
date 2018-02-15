@@ -59,3 +59,9 @@ When the user logs into the application, the user is able to search by keyword a
 
 **Contact Page:**
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Contact.png)
+
+**JSLint:**
+SLint, The JavaScript Code Quality Tool. This file allows JSLint to be run from a web browser. It can accept a source program and analyze it without sending it over the network.
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/tree/master/Lab%20Assignment%202/Documentation)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/JSlint%202.png)
