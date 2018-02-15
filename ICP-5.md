@@ -17,3 +17,11 @@ ScreenShots and Explanations:
 
 Android Studio:
 Android Studio The Official IDE for Android. Android Studio provides the fastest tools for building apps for every type of Android device. World-class code editing, debugging, performance tooling, a flexible build system, and an instant build/deploy system all allow you to focus on building unique and high-quality apps.
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP5/Documentation/Java%20activity.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP5/Documentation/Manifest.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP5/Documentation/Key%20gen.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP5/Documentation/Emulator.png)
