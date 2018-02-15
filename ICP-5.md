@@ -8,3 +8,12 @@ https://github.com/varma1096/ASE-/wiki/ICP4
 ICP team ID: 6-1
 
 The Summary of the ICP 5 is:
+
+Modify the MyMapsActivity class to display user’s current location with a marker on the mapHint: 
+Use Location service and Geocoder classes to complete the task
+
+
+ScreenShots and Explanations:
+
+Android Studio:
+Android Studio The Official IDE for Android. Android Studio provides the fastest tools for building apps for every type of Android device. World-class code editing, debugging, performance tooling, a flexible build system, and an instant build/deploy system all allow you to focus on building unique and high-quality apps.
