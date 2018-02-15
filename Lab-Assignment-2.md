@@ -52,9 +52,10 @@ With the help of Facebook login, the user can log in to the application with cho
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Google.png)
 
 **Mashup Application:**
-When the user logs into the application, the user is able to search by keyword and Translate it to language given in checklist.
+When the user logs into the application, the user is able to search by keyword and Translate it to language given in checklist. Along with that we can also provide results the YouTube search with that keyword and If the video clicked it will redirect that to video. 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Translate.png)
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Application%20Working.png)
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/youtube.jpeg)
 
 **Contact Page:**
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Contact.png)
