@@ -6,7 +6,7 @@ Name:** Mentey,Satya Venkata Ranga Janaki Sriram </br>
 Name:** Chithari Amaravathi, Rajiv Varma 
 **Class id:** 4
 
-**Wiki link :**
+**Wiki link :https://github.com/varma1096/ASE-/wiki/Lab-Assignment-2
 
 ICP team ID: 6-1
 
