@@ -46,8 +46,10 @@ The user needs to register in the application to Log into the application.
 
 **Oauth with Facebook and Google:**
 With the help of Facebook login, We can login to the application with Facebook username and password. If the user is not having a Facebook account, User can create one.
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/FBlogin.jpeg)
 
 With the help of Facebook login, the user can log in to the application with choose from existing accounts if he has one else he will create one. the user needs to enter username and password.
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Google.png)
 
 **Mashup Application:**
 When the user logs into the application, the user is able to search by keyword and Translate it to language given in checklist.
