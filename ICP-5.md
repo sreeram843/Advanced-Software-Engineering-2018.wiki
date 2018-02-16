@@ -26,4 +26,3 @@ Android Studio The Official IDE for Android. Android Studio provides the fastest
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP5/Documentation/Key%20gen.png)
 
-![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP5/Documentation/Emulator.png)
