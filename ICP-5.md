@@ -18,6 +18,10 @@ ScreenShots and Explanations:
 Android Studio:
 Android Studio The Official IDE for Android. Android Studio provides the fastest tools for building apps for every type of Android device. World-class code editing, debugging, performance tooling, a flexible build system, and an instant build/deploy system all allow you to focus on building unique and high-quality apps.
 
+
+A class for handling geocoding and reverse geocoding. Geocoding is the process of transforming a street address or other description of a location into a (latitude, longitude) coordinate. Reverse geocoding is the process of transforming a (latitude, longitude) coordinate into a (partial) address. The amount of detail in a reverse geocoded location description may vary, for example one might contain the full street address of the closest building, while another might contain only a city name and postal code. The Geocoder class requires a backend service that is not included in the core android framework. The Geocoder query methods will return an empty list if there no backend service in the platform. Use the isPresent() method to determine whether a Geocoder implementation exists.
+
+
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP5/Documentation/Java%201.png)
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP5/Documentation/Java%202.png)
@@ -26,3 +30,9 @@ Android Studio The Official IDE for Android. Android Studio provides the fastest
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP5/Documentation/Key%20gen.png)
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP5/Documentation/Screen%20Shot%202018-02-16%20at%204.54.31%20PM.png)
+
+References:
+https://en.wikipedia.org/wiki/Android_Studio
+
+
+Link to Source Code:https://github.com/sreeram843/Advanced-Software-Engineering-2018/tree/master/Lab%20Assignment%201/Source
