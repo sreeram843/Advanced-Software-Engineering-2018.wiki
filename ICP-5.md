@@ -13,7 +13,7 @@ Modify the MyMapsActivity class to display user’s current location with a mark
 Use Location service and Geocoder classes to complete the task
 
 
-##ScreenShots and Explanations:##
+## ScreenShots and Explanations: ##
 
 **Android Studio:**
 Android Studio The Official IDE for Android. Android Studio provides the fastest tools for building apps for every type of Android device. World-class code editing, debugging, performance tooling, a flexible build system, and an instant build/deploy system all allow you to focus on building unique and high-quality apps.
@@ -31,8 +31,9 @@ A class for handling geocoding and reverse geocoding. Geocoding is the process o
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP5/Documentation/Key%20gen.png)
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP5/Documentation/Screen%20Shot%202018-02-16%20at%204.54.31%20PM.png)
 
-References:
+**References:**
 https://en.wikipedia.org/wiki/Android_Studio
+https://developer.android.com/reference/android/location/Geocoder.html
 
 
-Link to Source Code:https://github.com/sreeram843/Advanced-Software-Engineering-2018/tree/master/ICP5/Source
+**Link to Source Code:**https://github.com/sreeram843/Advanced-Software-Engineering-2018/tree/master/ICP5/Source
