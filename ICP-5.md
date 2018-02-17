@@ -1,6 +1,6 @@
-Member 1 Name: Mentey,Satya Venkata Ranga Janaki Sriram Class id: 20
+**Member 1 Name:** Mentey,Satya Venkata Ranga Janaki Sriram Class id: 20
 
-Member 2 Name: Chithari Amaravathi, Rajiv Varma Class id: 4
+**Member 2 Name:** Chithari Amaravathi, Rajiv Varma Class id: 4
 
 Wiki Link:
 https://github.com/varma1096/ASE-/wiki/ICP-5
@@ -13,12 +13,12 @@ Modify the MyMapsActivity class to display user’s current location with a mark
 Use Location service and Geocoder classes to complete the task
 
 
-ScreenShots and Explanations:
+##ScreenShots and Explanations:##
 
-Android Studio:
+**Android Studio:**
 Android Studio The Official IDE for Android. Android Studio provides the fastest tools for building apps for every type of Android device. World-class code editing, debugging, performance tooling, a flexible build system, and an instant build/deploy system all allow you to focus on building unique and high-quality apps.
 
-
+**Geocoder Android:**
 A class for handling geocoding and reverse geocoding. Geocoding is the process of transforming a street address or other description of a location into a (latitude, longitude) coordinate. Reverse geocoding is the process of transforming a (latitude, longitude) coordinate into a (partial) address. The amount of detail in a reverse geocoded location description may vary, for example one might contain the full street address of the closest building, while another might contain only a city name and postal code. The Geocoder class requires a backend service that is not included in the core android framework. The Geocoder query methods will return an empty list if there no backend service in the platform. Use the isPresent() method to determine whether a Geocoder implementation exists.
 
 
