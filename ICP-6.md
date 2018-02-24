@@ -2,7 +2,7 @@
 
 **Member 2 Name:** Chithari Amaravathi, Rajiv Varma Class id: 4
 
-Wiki Link: https://github.com/varma1096/ASE-/wiki/ICP-5
+Wiki Link: https://github.com/varma1096/ASE-/wiki/ICP-6
 
 ICP team ID: 6-1
 
