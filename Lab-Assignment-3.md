@@ -2,7 +2,7 @@
 
 **Member 2 Name:** Chithari Amaravathi, Rajiv Varma Class id: 4
 
-**Wiki link :**https://github.com/varma1096/ASE-/wiki/Lab-Assignment-2
+**Wiki link :** https://github.com/varma1096/ASE-/wiki/Lab-Assignment-2
 
 **ICP team ID: 6-1**
 
@@ -25,7 +25,7 @@ References:
 3)Storage:  
 Use any of Firebase cloud services like Real-time storage etc.
 
-Check this tutorial:https://youtu.be/QETnC6SEwa04)
+Check this tutorial:https://youtu.be/QETnC6SEwa04
 
 Features:
 Use any of the smartphone hardware features like Sensors/Camera/Media/Connectivity/Maps etc.
