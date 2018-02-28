@@ -1,12 +1,13 @@
-** Member 1 Name: ** Mentey,Satya Venkata Ranga Janaki Sriram Class id: 20
+**Member 1 Name:** Mentey,Satya Venkata Ranga Janaki Sriram Class id: 20
 
-** Member 2 Name: ** Chithari Amaravathi, Rajiv Varma Class id: 4
+**Member 2 Name:** Chithari Amaravathi, Rajiv Varma Class id: 4
 
-**Wiki link : **https://github.com/varma1096/ASE-/wiki/Lab-Assignment-2
+**Wiki link :**https://github.com/varma1096/ASE-/wiki/Lab-Assignment-2
 
-ICP team ID: 6-1
+**ICP team ID: 6-1**
 
-The Summary of the Lab Assignment 3 is:
+**The Summary of the Lab Assignment 3 is:**
+
 Create android application following the guidelines strictly:
 
 1)Login and registration activities
@@ -32,4 +33,4 @@ Use any of the smartphone hardware features like Sensors/Camera/Media/Connectivi
 5)User Interface:
 Design UI with good UI practices and transitions from one activity to other
 
-## ScreenShots and Explanations: ##
+## ScreenShots and Explanations: 
