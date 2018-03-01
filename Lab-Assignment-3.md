@@ -46,8 +46,7 @@ REgistration
 
 Mainactovotoy
 
-![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180302-050145.png)
-
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180302-051359.png)
 home page 
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180301-100219.png)
