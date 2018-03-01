@@ -40,3 +40,14 @@ Firebase provides a real-time database and backend as a service. The service pro
 In this assignment, We used Firebase for the user registration
 
 Oauth with Facebook: With the help of Facebook login, We can login to the application with Facebook username and password. If the user is not having a Facebook account, User can create one.
+
+REgistration 
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180302-050245.png)
+
+Mainactovotoy
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180302-050145.png)
+
+home page 
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180301-100219.png)
