@@ -12,7 +12,7 @@ Make changes to the tutorial-7 source code to fulfill requirements:
 1.Create your own firebase account enable authentication using email and password 
 2.Make changes to the code to save image to the users' respective account such that when he login again it should display the previously stored images
 
-##ScreenShots and Explanations:
+## ScreenShots and Explanations:
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP7/Documentation/Code%20Snippet.png)
 
