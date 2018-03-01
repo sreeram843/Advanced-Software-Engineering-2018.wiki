@@ -1,6 +1,10 @@
-**Member 1 Name:** Mentey,Satya Venkata Ranga Janaki Sriram Class id: 20
+Member 1 <br />
+Name: **Mentey,Satya Venkata Ranga Janaki Sriram** <br />
+Class id: **20**
 
-**Member 2 Name:** Chithari Amaravathi, Rajiv Varma Class id: 4
+Member 2 <br />
+Name: **Chithari Amaravathi, Rajiv Varma** <br />
+Class id: **4**
 
 **Wiki Link:** https://github.com/varma1096/ASE-/wiki/ICP-6
 
