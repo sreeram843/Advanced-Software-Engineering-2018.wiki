@@ -34,3 +34,9 @@ Use any of the smartphone hardware features like Sensors/Camera/Media/Connectivi
 Design UI with good UI practices and transitions from one activity to other
 
 ## ScreenShots and Explanations: 
+**Firebase Database:**
+Firebase provides a real-time database and backend as a service. The service provides application developers an API that allows application data to be synchronized across clients and stored on Firebase's cloud. The company provides client libraries that enable integration with Android, iOS, JavaScript, Java, Objective-C, swift and Node.js applications. The database is also accessible through a REST API and bindings for several JavaScript frameworks such as AngularJS, React, Ember.js and Backbone.js. The REST API uses the Server-Sent Events protocol, which is an API for creating HTTP connections for receiving push notifications from a server. Developers using the real-time database can secure their data by using the company's server-side-enforced security rules.
+
+In this assignment, We used Firebase for the user registration
+
+Oauth with Facebook: With the help of Facebook login, We can login to the application with Facebook username and password. If the user is not having a Facebook account, User can create one.
