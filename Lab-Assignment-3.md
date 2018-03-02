@@ -70,9 +70,6 @@ Login Activity :
 IBM's visual recognition API key :
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/IBM%20watson.png)
 
-These are the API ID and Secret key for the Facebook OAuth Login Service.
-
-![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/fb%20keys.png)
 
 After we login , we have an option of taking a picture. Since this app uses visual recognition API provided IBM, we get an output as shown in the next screenshot.
 
