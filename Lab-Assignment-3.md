@@ -43,7 +43,8 @@ Oauth with Facebook: With the help of Facebook login, We can login to the applic
 
 This is our Home Activity where users are let to register and login. We also provided OAuth Service for the users to be able to login.
 
-![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180302-051359.png)
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180301-100219.png)
+
 
 This is our Sign UP Activity , when we tap on the button "Sign up" in the main activity ,it takes us to registration activity. We used the authentication service from the firebase.
 
@@ -62,6 +63,8 @@ Credentials in the firebase for the users to login . Here we've given one user n
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/credentials.png)
 
+Login Activity :
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180302-051359.png)
 
 
 IBM's visual recognition API key :
