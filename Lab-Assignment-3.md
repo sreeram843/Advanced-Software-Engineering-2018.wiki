@@ -60,13 +60,18 @@ home page
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180301-100219.png)
 
-api key 
+IBM's visual recognition API key :
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/IBM%20watson.png)
 
-watson visual recognition 
+These are the API ID and Secret key for the Facebook OAuth Login Service.
+
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/fb%20keys.png)
 
-taking a pic :
+After we login , we have an option of taking a picture. Since this app uses visual recognition API provided IBM, we get an output as shown in the next screenshot.
+
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/WhatsApp%20Image%202018-02-28%20at%2011.26.00%20PM.jpeg)
-ouput 
+
+
+When taken an image of coffee , it recognizes it as coffee (hot or cold).
+
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Output.PNG)
