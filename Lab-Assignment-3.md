@@ -41,8 +41,13 @@ In this assignment, We used Firebase for the user registration
 
 Oauth with Facebook: With the help of Facebook login, We can login to the application with Facebook username and password. If the user is not having a Facebook account, User can create one.
 
-REgistration 
+Mainactivity
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180302-051359.png)
+This is our Sign UP Activity , when we tap on the button "Sign up" in the main activity ,it takes us to registration activity. We used the authentication service from the firebase.
+
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180302-050245.png)
+
 adding fb 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/adding%20fb%20as%20login%20method.png)
 enabled services 
@@ -53,9 +58,7 @@ fb keys
 r2
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/credentials.png)
-Mainactovotoy
 
-![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180302-051359.png)
 home page 
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180301-100219.png)
