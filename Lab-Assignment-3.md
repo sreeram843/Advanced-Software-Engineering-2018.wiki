@@ -65,5 +65,8 @@ api key
 
 watson visual recognition 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/fb%20keys.png)
+
+taking a pic :
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/WhatsApp%20Image%202018-02-28%20at%2011.26.00%20PM.jpeg)
 ouput 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Output.PNG)
