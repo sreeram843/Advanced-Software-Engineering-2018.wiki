@@ -69,6 +69,8 @@ Login Activity :
 Code Snippet for the login activity using Firebase Authentication .
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot%20(70).png)
 
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot%20(64).png)
+
 IBM's visual recognition API key :
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/IBM%20watson.png)
 
