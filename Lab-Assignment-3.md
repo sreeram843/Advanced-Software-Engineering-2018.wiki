@@ -66,6 +66,8 @@ Credentials in the firebase for the users to login . Here we've given one user n
 Login Activity :
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot_20180302-051359.png)
 
+Code Snippet for the login activity using Firebase Authentication .
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/Screenshot%20(70).png)
 
 IBM's visual recognition API key :
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%203/Documentation/IBM%20watson.png)
