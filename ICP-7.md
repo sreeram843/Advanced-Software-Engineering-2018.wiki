@@ -37,7 +37,7 @@ Firebase Auth is a service that can authenticate users using only client-side co
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP7/Documentation/Application%20page.png)
 
-##Android
+## Android
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP7/Documentation/after%20login.jpg)
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/ICP7/Documentation/APPlogin.jpg)
