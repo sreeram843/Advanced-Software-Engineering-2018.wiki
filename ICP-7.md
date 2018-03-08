@@ -13,7 +13,9 @@ ICP team ID: 6-1
 The Summary of the ICP 7 is:
 
 Make changes to the tutorial-7 source code to fulfill requirements:
+
 1.Create your own firebase account enable authentication using email and password 
+
 2.Make changes to the code to save image to the users' respective account such that when he login again it should display the previously stored images
 
 ## ScreenShots and Explanations:
