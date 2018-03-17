@@ -31,6 +31,7 @@ Deploy the application to your android device/ ionic Lab
 The application should have good UI/UX.
 
 ## Screenshots
+Login and Registration Pages for the existing and new user respectively.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Login%20%26%20Signup.png)
 
@@ -40,6 +41,7 @@ The application should have good UI/UX.
 
 Clarifai is an artificial intelligence company that excels in visual recognition, solving real-world problems for businesses.
 
+We select an image and try to predict what kind of an image it is and analyze as well.
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Application.png)
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Application%201.png)
