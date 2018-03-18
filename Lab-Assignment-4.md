@@ -45,6 +45,8 @@ We select an image and try to predict what kind of an image it is and analyze as
 The API will return a list of concepts with corresponding probabilities of how likely it is these concepts are contained within the image or video.
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Application.png)
 
+After analyzing the image , the highest probabilities concepts are chosen and an analysis is made based on that.
+It then predicts what kind of an image it is and also the  category which it comes under to make accurate predictions.Finally after analyzing the image , it displays the attributes like as female and age 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Application%201.png)
 
 YSlow is a tool that analyses your page and tells you why it's slow. You can significantly reduce the page loading times and improve the user experience by running the tool and implementing its checklist-style suggestions. It also happens to be a free and open source.
