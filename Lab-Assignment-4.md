@@ -35,6 +35,8 @@ Login and Registration Pages for the existing and new user respectively.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Login%20%26%20Signup.png)
 
+Signing in to the interface to upload and analyze image.
+
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Login%201.png)
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Signup.png)
