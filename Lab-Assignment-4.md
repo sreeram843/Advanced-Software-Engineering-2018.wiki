@@ -52,12 +52,15 @@ It then predicts what kind of an image it is and also the  category which it com
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Application%201.png)
 
 YSlow is a tool that analyses your page and tells you why it's slow. You can significantly reduce the page loading times and improve the user experience by running the tool and implementing its checklist-style suggestions. It also happens to be a free and open source.
+We can see the statistics using Yslow . Our application makes some HTTP requests to the Visual recognition API and results are based on that API.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Yslow%201.png)
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/YSlow%202.png)
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/YSlow%203.png)
+
+We tested the application using karma/jasmine . We tested on login and Email validation.
 
 ![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Test%20cases.png)
 
