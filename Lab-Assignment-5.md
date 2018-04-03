@@ -22,6 +22,11 @@ It's a type of software (program) that can automatically analyze printed text an
 
 OCR is the process of turning a picture of text into text itself—in other words, producing something like a TXT or DOC file from a scanned JPG of a printed or handwritten page.
 
+LOgin and Registration Pages :
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Login.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%202/Documentation/Register.png)
 
 
 ![](https://github.com/varma1096/ASE-/blob/master/Screenshot%20(156).png)
