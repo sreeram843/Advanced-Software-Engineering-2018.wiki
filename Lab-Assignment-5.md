@@ -24,9 +24,13 @@ OCR is the process of turning a picture of text into text itself—in other word
 
 LOgin and Registration Pages :
 
-![](https://github.com/varma1096/ASE-/blob/master/Login.png)
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Login%20%26%20Signup.png)
 
-![](https://github.com/varma1096/ASE-/blob/master/Register.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Login%201.png)
+
+![](https://github.com/sreeram843/Advanced-Software-Engineering-2018/blob/master/Lab%20Assignment%204/Documentation/Signup.png)
+
 
 Mlab :![](https://github.com/varma1096/ASE-/blob/master/mlab.png)
 
