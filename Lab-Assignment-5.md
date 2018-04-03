@@ -26,8 +26,14 @@ OCR is the process of turning a picture of text into text itself—in other word
 
 ![](https://github.com/varma1096/ASE-/blob/master/Screenshot%20(156).png)
 
+Uploading an image to predict.
+
 ![](https://github.com/varma1096/ASE-/blob/master/Screenshot%20(157).png)
 
+Successfully updated in the mangoDB.
+
 ![](https://github.com/varma1096/ASE-/blob/master/Screenshot%20(158).png)
+
+Recognizes text/characters in the given Image.
 
 ![](https://github.com/varma1096/ASE-/blob/master/Screenshot%20(159).png)
